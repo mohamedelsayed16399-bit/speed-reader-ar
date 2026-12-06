@@ -50,7 +50,9 @@ textarea{width:100%;min-height:90px;font-family:inherit;font-size:14px;backgroun
 .done .tip{color:var(--dim);font-size:13px;line-height:1.9}
 footer{margin-top:22px;text-align:center;color:var(--dim);font-size:12px;line-height:2}
 </style>
-<link rel="manifest" href="./manifest.json"></head>
+<link rel="manifest" href="./manifest.json"><style>/* simfix-2026-12-06 tap targets: min touch size 44x44px (simulation #5) */
+button,[role="button"],input[type="button"],input[type="submit"],input[type="reset"]{min-height:44px;min-width:44px}
+</style></head>
 <body>
 <div class="wrap">
 <header>
