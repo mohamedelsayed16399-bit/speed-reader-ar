@@ -1,5 +1,5 @@
 // service worker — التحديثات توصل للمستخدم على طول، والأوفلاين لسه شغال
-const CACHE = 'speed-reader-ar-pwa-v7-d3121152';
+const CACHE = 'speed-reader-ar-pwa-v8-d3121152';
 const PREFIX = 'speed-reader-ar-';
 const CORE = ["./", "./index.html", "./offline.html", "./manifest.json", "./icon.svg", "./install.js", "./icons/icon-192.png", "./icons/icon-512.png", "./icons/icon-maskable-512.png"];
 function isOwnCache(k) { return k.startsWith(PREFIX) && k !== CACHE; }
